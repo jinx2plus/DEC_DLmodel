@@ -1,5 +1,19 @@
 ﻿# DEC_DLmodel
 
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+교통 검지기 시계열을 대상으로 한 비지도 군집화 실험입니다. 오토인코더로 잠재 특성을 추출하고 Deep Embedded Clustering(DEC)으로 교통 패턴을 분류하며, ACC·NMI·ARI 등으로 실험 결과를 비교합니다.
+
+<a id="english"></a>
+## Project Overview
+
+An unsupervised clustering experiment on traffic detector time series. It extracts latent features with an autoencoder, groups traffic patterns with Deep Embedded Clustering (DEC), and compares results using metrics such as ACC, NMI, and ARI.
+
+---
+
 이 저장소는 교통 검지기 시계열 데이터에 대해 **Deep Embedded Clustering(DEC)** 기반 실험을 정리한 프로젝트입니다.
 
 ## 프로젝트 개요
